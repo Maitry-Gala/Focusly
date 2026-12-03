@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Focusly",
+  "version": "0.7.1",
+  "description": "Shows a brief reminder and automatically closes Instagram tabs.",
+  "host_permissions": ["https://*.instagram.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://*.instagram.com/*"],
+    "run_at": "document_idle",
+    "js": ["content.js"]
+  }]
+}
